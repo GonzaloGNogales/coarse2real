@@ -1,12 +1,15 @@
 <h1 align="center">C2R: Coarse-to-Real</h1>
 
+<h3 align="center">NeurIPS 2026</h3>
+
 <p align="center">
   <a href="https://gonzalogn.com/">Gonzalo Gomez-Nogales</a><sup>1</sup>,
   <a href="https://yiconghong.me/">Yicong Hong</a><sup>2</sup>,
   <a href="https://chongjiange.github.io/">Chongjian Ge</a><sup>2</sup>,
-  Peiye Zhuang<sup>3</sup>,
+  <a href="https://payeah.net/">Peiye Zhuang</a><sup>3</sup>,
+  <a href="https://marccomino.github.io/">Marc Comino-Trinidad</a><sup>1</sup>,
   <a href="https://dancasas.github.io/">Dan Casas</a><sup>1</sup>,
-  <a href="https://zhouyisjtu.github.io/">Yi Zhou</a><sup>3</sup>
+  <a href="https://zhouyisjtu.github.io/">Yi Zhou</a><sup>2</sup>
 </p>
 
 <p align="center">
@@ -16,12 +19,19 @@
 </p>
 
 <p align="center">
+  <a href="https://gonzalognogales.github.io/coarse2real/">
+    <img src="https://img.shields.io/badge/Project-Page-blue.svg" alt="Project Page">
+  </a>
   <a href="https://arxiv.org/abs/2601.22301">
     <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv Paper">
   </a>
   <a href="https://huggingface.co/gonsaBRK/coarse2real">
     <img src="https://img.shields.io/badge/🤗%20Model-Weights-yellow" alt="Model Weights">
   </a>
+</p>
+
+<p align="center">
+  <img src="assets/teaser.webp" width="100%" alt="C2R teaser: coarse 3D control videos and the realistic videos C2R generates from them">
 </p>
 
 <p align="justify">
@@ -254,15 +264,11 @@ Third-party dependencies and model weights are subject to their own licenses.
 If you use this work in academic research, use this citation entry:
 
 ```bibtex
-@misc{gomeznogales2026coarsetoreal,
-  title         = {Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes},
-  author        = {Gomez-Nogales, Gonzalo and Hong, Yicong and Ge, Chongjian and Zhuang, Peiye and Comino-Trinidad, Marc and Casas, Dan and Zhou, Yi},
-  year          = {2026},
-  eprint        = {2601.22301},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  doi           = {10.48550/arXiv.2601.22301},
-  url           = {https://arxiv.org/abs/2601.22301}
+@inproceedings{gomeznogales2026coarsetoreal,
+  title     = {Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes},
+  author    = {Gomez-Nogales, Gonzalo and Hong, Yicong and Ge, Chongjian and Zhuang, Peiye and Comino-Trinidad, Marc and Casas, Dan and Zhou, Yi},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026}
 }
 ```
 
@@ -274,6 +280,6 @@ For questions or collaborations, please contact:
 * **Email:** [[gonzalo.gomez@urjc.es](mailto:gonzalo.gomez@urjc.es)]
 
 * **Name:** Yi Zhou
-* **Email:** [[yizhou@roblox.com](mailto:yizhou@roblox.com)]
+* **Email:** [[yizho@adobe.com](mailto:yizho@adobe.com)]
 * **Email:** [[zhouyisjtu2012@gmail.com](mailto:zhouyisjtu2012@gmail.com)]
 
