@@ -377,6 +377,13 @@ h3 {
 
 .band .section { padding-top: 0; }
 
+/* Poster: last section, so it carries its own space before the footer */
+.poster { padding-bottom: clamp(48px, 7vw, 88px); }
+.poster-card { display: block; box-shadow: var(--shadow-md); transition: transform 160ms ease, box-shadow 160ms ease; }
+.poster-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.poster-card img { width: 100%; }
+.poster-note { margin: 16px 0 0; text-align: center; color: var(--ink-mute); font-size: 0.92rem; }
+
 /* Footer */
 .footer {
   padding: 36px 0 44px;
