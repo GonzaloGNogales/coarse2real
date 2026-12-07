@@ -1,6 +1,4 @@
-<h1 align="center">C2R: Coarse-to-Real</h1>
-
-<h3 align="center">Generative Rendering for Populated Dynamic Scenes</h3>
+<h1 align="center">C2R: Coarse-to-Real<br><sub>Generative Rendering for Populated Dynamic Scenes</sub></h1>
 
 <h3 align="center">NeurIPS 2026</h3>
 
