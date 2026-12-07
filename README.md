@@ -19,15 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://gonzalognogales.github.io/coarse2real/">
-    <img src="https://img.shields.io/badge/Project-Page-blue.svg" alt="Project Page">
-  </a>
-  <a href="https://arxiv.org/abs/2601.22301">
-    <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv Paper">
-  </a>
-  <a href="https://huggingface.co/gonsaBRK/coarse2real">
-    <img src="https://img.shields.io/badge/🤗%20Model-Weights-yellow" alt="Model Weights">
-  </a>
+  <a href="https://gonzalognogales.github.io/coarse2real/"><img src="https://img.shields.io/badge/Project-Page-blue.svg" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2601.22301"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv Paper"></a>
+  <a href="https://huggingface.co/gonsaBRK/coarse2real"><img src="https://img.shields.io/badge/🤗%20Model-Weights-yellow" alt="Model Weights"></a>
 </p>
 
 <p align="center">
