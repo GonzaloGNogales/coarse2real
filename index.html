@@ -14,7 +14,7 @@
 </head>
 <body>
 
-<nav class="nav nav-swipe"><div class="wrap"><div class="nav-inner"><a class="nav-brand" href="#top">C2R</a><div class="nav-links"><a href="#abstract">Abstract</a><a href="#pipeline">Pipeline Overview</a><a href="#results">Results</a><a href="#applications">Applications</a><a href="#comparison">Comparison</a><a href="#poster">Poster</a></div></div></div></nav>
+<nav class="nav nav-swipe"><div class="wrap"><div class="nav-inner"><a class="nav-brand" href="#top">C2R</a><div class="nav-links"><a href="#abstract">Abstract</a><a href="#pipeline">Pipeline Overview</a><a href="#results">Results</a><a href="#applications">Applications</a><a href="#comparison">Comparison</a><a href="#poster">Poster</a><a href="#citation">Citation</a></div></div></div></nav>
 <!-- ============================ Hero ============================ -->
 <header class="hero" id="top">
   <div class="wrap">
@@ -500,6 +500,22 @@
   </div>
 </section>
 
+<!-- ============================ Citation ============================ -->
+<section class="section citation" id="citation">
+  <div class="wrap">
+    <div class="section-head"><h2>Citation</h2></div>
+    <div class="card cite-card">
+      <button class="cite-copy" type="button" aria-live="polite">Copy</button>
+      <pre><code id="bibtex">@inproceedings{gomeznogales2026coarsetoreal,
+  title     = {Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes},
+  author    = {Gomez-Nogales, Gonzalo and Hong, Yicong and Ge, Chongjian and Zhuang, Peiye and Comino-Trinidad, Marc and Casas, Dan and Zhou, Yi},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="footer">
@@ -533,6 +549,30 @@
     });
   }, { rootMargin: '200px 0px' });
   videos.forEach(function (v) { io.observe(v); });
+})();
+
+// Citation: copy the BibTeX entry. If the clipboard is unavailable, select the
+// text instead so it can be copied by hand.
+(function () {
+  var btn = document.querySelector('.cite-copy'), code = document.getElementById('bibtex');
+  if (!btn || !code) return;
+  var timer = null;
+  function say(text) {
+    btn.textContent = text;
+    clearTimeout(timer);
+    timer = setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+  }
+  function selectText() {
+    var range = document.createRange(), sel = window.getSelection();
+    range.selectNodeContents(code);
+    sel.removeAllRanges();
+    sel.addRange(range);
+    say('Selected');
+  }
+  btn.addEventListener('click', function () {
+    if (!navigator.clipboard) { selectText(); return; }
+    navigator.clipboard.writeText(code.textContent + '\n').then(function () { say('Copied'); }, selectText);
+  });
 })();
 
 // Navigation scroll-spy: highlight the link of the section currently on screen.
@@ -582,7 +622,8 @@
       var r = s.getBoundingClientRect();
       if (r.top <= line) best = s; // sections are in document order: last one above the line wins
     });
-    if (!best && sections.length && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) best = sections[sections.length - 1];
+    // At the very bottom the last section wins, even when it is too short to reach the line.
+    if (sections.length && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) best = sections[sections.length - 1];
     setActive(best ? best.id : null);
   }
   var ticking = false;
